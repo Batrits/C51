@@ -185,8 +185,8 @@
    ```
 
 5. **下图是用与、或、非门电路构成的数字逻辑电路，要求利用位逻辑运算指令实现硬件电路功能。**
-
-<img title="" src="file:///D:/Study/C51/assets/2026-01-03-11-39-48-IMG_20260103_113929.png" alt="" width="338" data-align="right">
+   
+   <img title="" src="./assets/2026-01-03-11-39-48-IMG_20260103_113929.png" alt="" data-align="right" width="282">
 
 ```asm6502
 ;处理下面P1.4,P1.5,P1,6部分
