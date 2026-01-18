@@ -507,7 +507,7 @@ MAIN:
     MOV R1,#05
     CLR F0
 
-    MOV TMOD,#51H ;t1对应50h,t0对应01h
+    MOV TMOD,#61H ;t1对应60h,t0对应01h
     MOV TH0,#3CH
     MOV TL0,#0B0H
     MOV TH1,#0FFH
@@ -550,10 +550,11 @@ PERIOD_1S:
     RETI
 
 CTM1:
-        DJNZ R1,EXT
+    DJNZ R1,EXT_1
     MOV R1,#05
-        CPL P1.2
-        RETI
+	CPL P1.2
+EXT_1:
+	RETI
 
 END
 ```
